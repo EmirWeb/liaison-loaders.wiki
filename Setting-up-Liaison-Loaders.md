@@ -1,7 +1,6 @@
 * [Step 1: Dependencies](#Step1)
 * [Step 2: Database](#Step2)
 * [Step 3: ContentProvider](#Step3)
-* [Step 4: Task Service](#Step4)
 
 ## <a name="Step1"></a>Step 1: Dependencies
 ### pom.xml
